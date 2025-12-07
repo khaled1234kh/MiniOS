@@ -1,0 +1,29 @@
+MiniOS Simulator - Source Files List
+=====================================
+
+This file lists all Java source files that should be in the src/ directory.
+
+Required Files (10 total):
+--------------------------
+1. Process.java              - Process data model class
+2. CPUScheduler.java         - Base abstract scheduler class
+3. FCFS.java                 - First-Come First-Served algorithm
+4. SJF.java                  - Shortest Job First algorithm
+5. PriorityScheduling.java  - Priority scheduling algorithm
+6. RoundRobin.java           - Round Robin algorithm
+7. Paging.java              - Paging memory management
+8. Segmentation.java         - Segmentation memory management
+9. MiniOS.java              - Command-line interface (main entry point)
+10. MiniOSGUI.java           - Graphical user interface (main entry point)
+
+All files are required for the project to compile and run correctly.
+
+To compile:
+  javac *.java
+
+To run CLI:
+  java MiniOS
+
+To run GUI:
+  java MiniOSGUI
+
