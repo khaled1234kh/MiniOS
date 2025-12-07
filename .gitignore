@@ -1,4 +1,6 @@
 # Compiled class files
+# Allow .class files in src/ directory
+!src/*.class
 *.class
 
 # Log files
