@@ -100,3 +100,4 @@
 - For Round Robin, choose a reasonable time quantum (e.g., 2-5)
 - Memory sizes should be reasonable (total memory should accommodate all processes)
 
+

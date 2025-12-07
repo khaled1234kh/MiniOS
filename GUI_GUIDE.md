@@ -159,3 +159,4 @@ Take screenshots of:
 - **"Not enough memory"**: Reduce process sizes or increase total memory
 - **"Process not found"**: Make sure Process ID matches an allocated process
 
+
