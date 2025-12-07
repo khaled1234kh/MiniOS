@@ -44,8 +44,8 @@ This project implements a Mini Operating System Simulator that demonstrates:
 ### Step 1: Download/Clone the Project
 
 ```bash
-git clone https://github.com/khaled1234kh/Operating-System.git
-cd Operating-System/src
+git clone https://github.com/khaled1234kh/MiniOSProject.git
+cd MiniOSProject/src
 ```
 
 Or download the ZIP file and extract it, then navigate to the `src` folder.
@@ -176,7 +176,7 @@ This will open a window with a tabbed interface:
 ## 📁 Project Structure
 
 ```
-Operating-System/
+MiniOSProject/
 ├── src/
 │   ├── MiniOS.java              # Command-line main program
 │   ├── MiniOSGUI.java           # GUI version (Bonus)

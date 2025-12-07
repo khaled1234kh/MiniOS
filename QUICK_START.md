@@ -3,9 +3,15 @@
 ## How to Run the Project
 
 1. **Open Command Prompt or Terminal**
-2. **Navigate to the src folder:**
+2. **Clone or download the project, then navigate to the src folder:**
    ```bash
-   cd C:\Users\MSI\Desktop\MiniOS_Simulator\src
+   git clone https://github.com/khaled1234kh/MiniOSProject.git
+   cd MiniOSProject/src
+   ```
+   
+   Or if you downloaded the ZIP file:
+   ```bash
+   cd MiniOSProject-main/src
    ```
 
 3. **Compile all Java files:**
