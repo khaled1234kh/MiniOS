@@ -263,15 +263,7 @@ MiniOSProject/
 
 ## 👥 Team Members
 
-- [Add your team member names here]
-
-## 📚 Course Information
-
-- **Course**: CSC311 - Operating Systems
-- **Instructors**: Dr Sabah Elsayed & Dr Ibrahim Desouky
-- **Semester**: Fall 2025
-- **TAs**: Tasnim Salah, Hadeer Khaled, Yasmina Eldafrawy, Roba Mamdouh
-- **University**: Future University in Egypt
+- Khaled Mohamed, Talal Youssef, Youssef Montasser, Mahmoud Ashry
 
 ## 📝 Deliverables
 
@@ -289,23 +281,4 @@ MiniOSProject/
 - ✅ **Gantt Charts**: Text-based Gantt charts for all algorithms
 - ✅ **Statistics**: CPU utilization, average waiting time, average turnaround time
 - ✅ **Address Translation**: Logical to physical address translation for both paging and segmentation
-- ✅ **GUI**: Optional GUI implemented (Bonus points)
-
-## 📄 License
-
-This project is for educational purposes only.
-
-## 🤝 Contributing
-
-This is a course project. For issues or questions, please contact the course TAs.
-
-## 📞 Support
-
-For questions or issues:
-- Check the `QUICK_START.md` for quick examples
-- Check the `GUI_GUIDE.md` for GUI-specific help
-- Contact course TAs: Tasnim Salah, Hadeer Khaled, Yasmina Eldafrawy, Roba Mamdouh
-
----
-
-**Happy Simulating! 🚀**
+- ✅ **GUI**: Optional GUI implemented
